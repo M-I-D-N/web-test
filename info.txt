@@ -1,0 +1,7 @@
+mkdir folder_1 - Створити нову папку
+move folder_1 folder_2 - перемістити folder_1 в folder_2
+notepad info.txt - Відкрити файл в Notepad
+notepad test.txt - Create файл в Notepad
+type nul > filename.txt - Створити файл
+copy nul filename.txt - Створити файл (Альтернатива) методом копіювання неіснуючого файлу
+cls - Очистити консоль
